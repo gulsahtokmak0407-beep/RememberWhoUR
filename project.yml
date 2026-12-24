@@ -1,0 +1,22 @@
+name: RememberWhoUR
+options:
+  bundleIdPrefix: com.rememberwhour
+targets:
+  RememberWhoUR:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rememberwhour.app
+        INFOPLIST_KEY_CFBundleDisplayName: "Remember Who U R"
+        INFOPLIST_KEY_NSCameraUsageDescription: "Yüz analizi için kameranızı kullanmak gerekiyor."
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: "Yüz analizi için fotoğraf seçmenize izin verin."
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "Paylaşım kartını galerinize kaydetmek için izin verin."
+        INFOPLIST_KEY_UIUserInterfaceStyle: Dark
+        INFOPLIST_KEY_UIStatusBarStyle: UIStatusBarStyleLightContent
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "5.9"
